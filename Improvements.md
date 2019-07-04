@@ -16,3 +16,6 @@ This is supposed to be the page that registers all of the (hopefully) good sugge
 1. Create a Dockerfile with a Conventioned setup for the library.
     - **Status**: almost done, but still a bit far from a *PR*.
     - **Description**: the Dockerfile will create a container where things will **always** work, eliminating installation issues and making everything reproducible anywhere. This will also help with contributions, as all contributors will end up with the same environment.
+1. Add notes about the why we use repeat purchases and why we eliminate the first transactions in the code.
+    - **Status**: no schedule.
+    - **Description**: More information about this topic can be found on the *Vignettes* section of the [BTYD library](https://cran.r-project.org/web/packages/BTYD/index.html), which is mentioned at the [main page](https://github.com/CamDavidsonPilon/lifetimes) of the Lifetimes library.
