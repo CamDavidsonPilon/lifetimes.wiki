@@ -20,4 +20,4 @@ This is supposed to be the page that registers all of the (hopefully) good sugge
     - **Status**: not yet scheduled.
     - **Description**: More information about this topic can be found on the *Vignettes* section of the [BTYD library](https://cran.r-project.org/web/packages/BTYD/index.html), which is mentioned at the [main page](https://github.com/CamDavidsonPilon/lifetimes) of the Lifetimes library.
 1. Put the `_negative_log_likelihood()` result inside the fitter's summary and make the convergence another plot.
-    - **Status**: not yet scheduled.
+    - **Status**: waiting for *PR* approval.
