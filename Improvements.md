@@ -23,3 +23,7 @@ This is supposed to be the page that registers all of the (hopefully) good sugge
     - **Status**: waiting for *PR* approval.
 1. Add a better description to the Calibration vs Holdout Purchases Plot
     - **Status**: not yet scheduled.
+1. Add more documentation to the `expected_cumulative_transactions()` function.
+    - **Status**: waiting for *PR* approval.
+1. Look into column naming inconsistencies in the `BetaGeoBetaBinomFitter` and also create a summary property for the `ParetoNBDFitter`.
+    - **Status**: not yet scheduled.
